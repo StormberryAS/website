@@ -1,0 +1,18 @@
+Third-Party Notices
+===================
+
+Moved out of LICENSE so that GitHub, F-Droid and other licence scanners can
+detect the MIT licence. A LICENSE file with anything appended after the MIT
+text is reported as NOASSERTION, which reads as "unlicensed" to tooling and
+blocks F-Droid inclusion.
+
+-------------------
+
+Inter (fonts/)
+  License:   SIL Open Font License 1.1 (OFL-1.1)
+  Author:    Rasmus Andersson
+  Source:    https://rsms.me/inter/
+  Copyright (c) 2016 The Inter Project Authors
+
+  This Font Software is licensed under the SIL Open Font License, Version 1.1.
+  Full license text: https://scripts.sil.org/OFL

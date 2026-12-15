@@ -47,6 +47,7 @@ theme: null
 exclude:
   - .npmrc
   - LICENSE
+  - NOTICE
   - PREVIEW-V2.md
   - README.md
   - __pycache__/
