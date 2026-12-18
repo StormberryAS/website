@@ -129,21 +129,21 @@
   </url>
   <url>
     <loc>https://stormberry.as/privacy</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-09-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://stormberry.as/privacy" />
     <xhtml:link rel="alternate" hreflang="no" href="https://stormberry.as/no-personvern" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://stormberry.as/privacy" />
   </url>
   <url>
     <loc>https://stormberry.as/no-personvern</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-09-03</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://stormberry.as/privacy" />
     <xhtml:link rel="alternate" hreflang="no" href="https://stormberry.as/no-personvern" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://stormberry.as/privacy" />
   </url>
   <url>
     <loc>https://stormberry.as/labs</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-09-03</lastmod>
   </url>
   <url>
     <loc>https://stormberry.as/ai-act-artikkel-4-opplaering</loc>
@@ -151,7 +151,7 @@
   </url>
   <url>
     <loc>https://stormberry.as/blog</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-09-03</lastmod>
   </url>
   <url>
     <loc>https://stormberry.as/blog202604</loc>
@@ -175,6 +175,10 @@
   </url>
   <url>
     <loc>https://stormberry.as/blog202609</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-09-03</lastmod>
+  </url>
+  <url>
+    <loc>https://stormberry.as/blog202610</loc>
+    <lastmod>2026-09-03</lastmod>
   </url>
 </urlset>

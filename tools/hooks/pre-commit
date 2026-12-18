@@ -4,8 +4,10 @@
 #   git config core.hooksPath tools/hooks
 #
 # (core.hooksPath replaces .git/hooks for that clone; undo with git config --unset core.hooksPath.)
-# - A commit that touches the TypeScript sources, a root .js, a page or the build configuration
-#   runs tools/build-ts.sh --check.
+# - A commit that touches the TypeScript sources, a root .js, a page, a Markdown copy of a page
+#   (a .md beside a .html of the same name; README.md and PREVIEW-V2.md do not count), llms.txt,
+#   no-llms.txt or the build configuration runs tools/build-ts.sh --check (which also checks
+#   the Markdown copies of the pages with generate_markdown.py --check).
 # - A commit that touches the contact-form Worker (cloudflare-worker/), its check script or the
 #   package files runs tools/check-worker.sh (type check, tests, and with wrangler installed the
 #   types and bundle checks).
@@ -14,17 +16,27 @@
 set -eu
 cd "$(git rev-parse --show-toplevel)"
 staged="$(git diff --cached --name-only)"
+# Markdown copies of pages: a .md with a .html of the same name beside it.
+is_copy() { case "$1" in *.md) [ -e "${1%.md}.html" ] || git cat-file -e "HEAD:${1%.md}.html" 2>/dev/null ;; *) return 1 ;; esac; }
 site=0
 worker=0
-if printf '%s\n' "$staged" | grep -Eq '^(ts/|[^/]*\.js$|[^/]*\.html$|no/[^/]*\.html$|tsconfig\.json$|package(-lock)?\.json$|bump_assets\.py$|tools/build-ts\.sh$)'; then
+if printf '%s\n' "$staged" | grep -Eq '^(ts/|[^/]*\.js$|[^/]*\.html$|no/[^/]*\.html$|tsconfig\.json$|package(-lock)?\.json$|bump_assets\.py$|tools/build-ts\.sh$|generate_markdown\.py$|(no-)?llms\.txt$)'; then
   site=1
 fi
+for f in $staged; do
+  if is_copy "$f"; then site=1; fi
+done
 if printf '%s\n' "$staged" | grep -Eq '^(cloudflare-worker/|tools/check-worker\.sh$|package(-lock)?\.json$)'; then
   worker=1
 fi
 if [ "$site" = 1 ]; then
-  if ! git diff --quiet -- ts tsconfig.json package.json package-lock.json bump_assets.py tools/build-ts.sh ':(glob)*.js' ':(glob)*.html' ':(glob)no/*.html'; then
-    echo "pre-commit: unstaged changes in ts/, a root .js, a page or the build config; the check reads the working tree, so stage or stash them first" >&2
+  copies=""
+  for f in $(git ls-files -- '*.md'); do
+    if is_copy "$f"; then copies="$copies $f"; fi
+  done
+  # shellcheck disable=SC2086  # page and copy names hold no spaces
+  if ! git diff --quiet -- ts tsconfig.json package.json package-lock.json bump_assets.py tools/build-ts.sh generate_markdown.py llms.txt no-llms.txt ':(glob)*.js' ':(glob)*.html' ':(glob)no/*.html' $copies; then
+    echo "pre-commit: unstaged changes in ts/, a root .js, a page, a Markdown copy, an llms file or the build config; the check reads the working tree, so stage or stash them first" >&2
     exit 1
   fi
   tools/build-ts.sh --check

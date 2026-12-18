@@ -44,6 +44,16 @@ include:
 # build image (github-pages 232): the only change to the site is that /assets/css/style.css is gone.
 theme: null
 
+# Every indexable page has a Markdown copy beside it (about.html and about.md), written by
+# generate_markdown.py for AI assistants. GitHub Pages turns Markdown files without front
+# matter into pages (the jekyll-optional-front-matter plugin), so about.md would be rendered
+# into a second about.html and collide with the real one. require_front_matter: true turns
+# that plugin off. The copies carry no front matter, so Jekyll publishes each one as a static
+# file, byte for byte. Never remove this line while the copies exist. Tested 13 December 2026
+# with the Pages build image (github-pages 232): the only changes to the site are the copies,
+# the Markdown link in each page head, and the Markdown links in llms.txt and no-llms.txt.
+require_front_matter: true
+
 exclude:
   - .npmrc
   - LICENSE
@@ -55,6 +65,7 @@ exclude:
   - cloudflare-worker/
   - bump_assets.py
   - generate_sitemap.py
+  - generate_markdown.py
   - make_svg.py
   - patch_title.py
   - trace.py

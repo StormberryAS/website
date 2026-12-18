@@ -6,48 +6,49 @@ Founded by Marcos Thomassen Povoa after fourteen years in industrial and maritim
 
 ## Core pages
 
-- [Stormberry AS](https://stormberry.as/): What an operational AI partner is, the loop in three motions, and who it is for.
-- [How we work](https://stormberry.as/services): The three motions set out one by one, and what a client actually receives.
-- [The loop in full](https://stormberry.as/ai): The longest description of the operational AI practice, motion by motion.
-- [AI on your sales pipeline](https://stormberry.as/sales): Deals scored against your strategy so the right opportunities surface. Less time on noise.
-- [AI in your strategy](https://stormberry.as/strategy): The year's actual pipeline and operations data used to update the strategy, so it describes reality plus an aim rather than a wish list.
-- [Global delivery](https://stormberry.as/culture): Cross-cultural communication built into how every motion is delivered, not sold as a separate service line.
-- [About Stormberry AS](https://stormberry.as/about): The company, the founder, and the industrial and maritime sales background behind it.
-- [Contact](https://stormberry.as/contact): Email, phone or a form sent over an encrypted connection (HTTPS). No cookies and no analytics scripts. We reply within two working days.
+- [Stormberry AS](https://stormberry.as/): What an operational AI partner is, the loop in three motions, and who it is for. Markdown: https://stormberry.as/index.md
+- [How we work](https://stormberry.as/services): The three motions set out one by one, and what a client actually receives. Markdown: https://stormberry.as/services.md
+- [The loop in full](https://stormberry.as/ai): The longest description of the operational AI practice, motion by motion. Markdown: https://stormberry.as/ai.md
+- [AI on your sales pipeline](https://stormberry.as/sales): Deals scored against your strategy so the right opportunities surface. Less time on noise. Markdown: https://stormberry.as/sales.md
+- [AI in your strategy](https://stormberry.as/strategy): The year's actual pipeline and operations data used to update the strategy, so it describes reality plus an aim rather than a wish list. Markdown: https://stormberry.as/strategy.md
+- [Global delivery](https://stormberry.as/culture): Cross-cultural communication built into how every motion is delivered, not sold as a separate service line. Markdown: https://stormberry.as/culture.md
+- [About Stormberry AS](https://stormberry.as/about): The company, the founder, and the industrial and maritime sales background behind it. Markdown: https://stormberry.as/about.md
+- [Contact](https://stormberry.as/contact): Email, phone or a form sent over an encrypted connection (HTTPS). No cookies and no analytics scripts. We reply within two working days. Markdown: https://stormberry.as/contact.md
 
 ## Specialist offerings
 
-- [EU AI Act Article 4 training, in Norwegian](https://stormberry.as/ai-act-artikkel-4-opplaering): Half-day and full-day courses in AI literacy (KI-kompetanse) for Norwegian companies, updated after the July 2026 rule change.
-- [OnSide AI partnership](https://stormberry.as/partnerships): Stormberry AS is the official OnSide AI distribution partner for Norway, bringing real-time AI video intelligence to Norwegian industry.
-- [Stormberry Labs](https://stormberry.as/labs): A live portfolio of functioning AI prototypes, each built in a single session and published as a working tool.
+- [EU AI Act Article 4 training, in Norwegian](https://stormberry.as/ai-act-artikkel-4-opplaering): Half-day and full-day courses in AI literacy (KI-kompetanse) for Norwegian companies, updated after the July 2026 rule change. Markdown: https://stormberry.as/ai-act-artikkel-4-opplaering.md
+- [OnSide AI partnership](https://stormberry.as/partnerships): Stormberry AS is the official OnSide AI distribution partner for Norway, bringing real-time AI video intelligence to Norwegian industry. Markdown: https://stormberry.as/partnerships.md
+- [Stormberry Labs](https://stormberry.as/labs): A live portfolio of functioning AI prototypes, each built in a single session and published as a working tool. Markdown: https://stormberry.as/labs.md
 
 ## Norsk
 
-- [Stormberry AS på norsk](https://stormberry.as/no): The Norwegian version of the site, with its own pages for the loop, sales, strategy, culture and contact.
-- [Slik jobber vi](https://stormberry.as/no-tjenester): The three motions of the loop, in Norwegian.
-- [KI i salgspipelinen](https://stormberry.as/no-salg): AI on the sales pipeline, in Norwegian.
-- [KI i strategien](https://stormberry.as/no-strategi): AI in strategy, in Norwegian.
-- [Global leveranse](https://stormberry.as/no-kultur): Cross-cultural delivery, in Norwegian.
-- [Kontakt](https://stormberry.as/no-kontakt): Contact page, in Norwegian.
-- [Om Stormberry AS](https://stormberry.as/no-om-oss): The company and the founder, in Norwegian.
-- [Kretsløpet i sin helhet](https://stormberry.as/no-ki): The operational AI practice described in full, in Norwegian.
-- [OnSide AI-partnerskap](https://stormberry.as/no-partnerskap): The OnSide AI distribution partnership, in Norwegian.
+- [Stormberry AS på norsk](https://stormberry.as/no): The Norwegian version of the site, with its own pages for the loop, sales, strategy, culture and contact. Markdown: https://stormberry.as/no.md
+- [Slik jobber vi](https://stormberry.as/no-tjenester): The three motions of the loop, in Norwegian. Markdown: https://stormberry.as/no-tjenester.md
+- [KI i salgspipelinen](https://stormberry.as/no-salg): AI on the sales pipeline, in Norwegian. Markdown: https://stormberry.as/no-salg.md
+- [KI i strategien](https://stormberry.as/no-strategi): AI in strategy, in Norwegian. Markdown: https://stormberry.as/no-strategi.md
+- [Global leveranse](https://stormberry.as/no-kultur): Cross-cultural delivery, in Norwegian. Markdown: https://stormberry.as/no-kultur.md
+- [Kontakt](https://stormberry.as/no-kontakt): Contact page, in Norwegian. Markdown: https://stormberry.as/no-kontakt.md
+- [Om Stormberry AS](https://stormberry.as/no-om-oss): The company and the founder, in Norwegian. Markdown: https://stormberry.as/no-om-oss.md
+- [Kretsløpet i sin helhet](https://stormberry.as/no-ki): The operational AI practice described in full, in Norwegian. Markdown: https://stormberry.as/no-ki.md
+- [OnSide AI-partnerskap](https://stormberry.as/no-partnerskap): The OnSide AI distribution partnership, in Norwegian. Markdown: https://stormberry.as/no-partnerskap.md
 - [llms.txt på norsk](https://stormberry.as/no-llms.txt): This file in Norwegian.
 
 ## Blog
 
-- [Stormberry blog](https://stormberry.as/blog): Field notes on operational AI, sales discipline, strategy and cross-cultural delivery, from the founder.
-- [Archive, April 2026](https://stormberry.as/blog202604): Posts published in April 2026.
-- [Archive, May 2026](https://stormberry.as/blog202605): Posts published in May 2026.
-- [Archive, June 2026](https://stormberry.as/blog202606): Posts published in June 2026.
-- [Archive, July 2026](https://stormberry.as/blog202607): Posts published in July 2026.
-- [Archive, August 2026](https://stormberry.as/blog202608): Posts published in August 2026.
-- [Archive, September 2026](https://stormberry.as/blog202609): Posts published in September 2026.
+- [Stormberry blog](https://stormberry.as/blog): Field notes on operational AI, sales discipline, strategy and cross-cultural delivery, from the founder. Markdown: https://stormberry.as/blog.md
+- [Archive, April 2026](https://stormberry.as/blog202604): Posts published in April 2026. Markdown: https://stormberry.as/blog202604.md
+- [Archive, May 2026](https://stormberry.as/blog202605): Posts published in May 2026. Markdown: https://stormberry.as/blog202605.md
+- [Archive, June 2026](https://stormberry.as/blog202606): Posts published in June 2026. Markdown: https://stormberry.as/blog202606.md
+- [Archive, July 2026](https://stormberry.as/blog202607): Posts published in July 2026. Markdown: https://stormberry.as/blog202607.md
+- [Archive, August 2026](https://stormberry.as/blog202608): Posts published in August 2026. Markdown: https://stormberry.as/blog202608.md
+- [Archive, September 2026](https://stormberry.as/blog202609): Posts published in September 2026. Markdown: https://stormberry.as/blog202609.md
+- [Archive, October 2026](https://stormberry.as/blog202610): Posts published in October 2026. Markdown: https://stormberry.as/blog202610.md
 
 ## Optional
 
-- [Privacy policy](https://stormberry.as/privacy): No cookies, no analytics scripts, and no data sold, shared or monetised.
-- [Personvernerklæring](https://stormberry.as/no-personvern): The privacy policy in Norwegian.
+- [Privacy policy](https://stormberry.as/privacy): No cookies, no analytics scripts, and no data sold, shared or monetised. Markdown: https://stormberry.as/privacy.md
+- [Personvernerklæring](https://stormberry.as/no-personvern): The privacy policy in Norwegian. Markdown: https://stormberry.as/no-personvern.md
 - [Contact card](https://stormberry.as/qr): vCard and QR code for the founder.
 - [PGP public key](https://stormberry.as/marcos.asc): Public key for encrypted email to security@stormberry.as.
 - [security.txt](https://stormberry.as/.well-known/security.txt): RFC 9116 security contact.

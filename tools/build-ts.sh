@@ -4,13 +4,15 @@
 #   tools/build-ts.sh           install the pinned compiler, compile every ts/*.ts (the .d.ts
 #                               files hold types only) into the .js of the same name at the
 #                               repository root, then run bump_assets.py so every page carries
-#                               the current ?v= stamp
+#                               the current ?v= stamp, and generate_markdown.py so every page
+#                               has a current Markdown copy (about.html -> about.md)
 #   tools/build-ts.sh --force   the same, but overwrite a compiled .js even when it holds a hand
 #                               edit (see below)
 #   tools/build-ts.sh --check   change nothing in the site: fail when a compiled .js is missing,
 #                               is not tracked by git, or is not byte for byte what ts/ compiles
-#                               to (someone edited the .js by hand, or forgot to build), or when a
-#                               page carries a stale ?v=
+#                               to (someone edited the .js by hand, or forgot to build), when a
+#                               page carries a stale ?v=, or when a Markdown copy, its head link
+#                               or its line in llms.txt / no-llms.txt is stale
 #
 # The compiled .js files are committed on purpose: GitHub Pages and the nsite publish the
 # repository's files as they are, with no build step of their own. Edit ts/*.ts, never the .js.
@@ -82,6 +84,7 @@ if [ "$MODE" = check ]; then
     fi
   done
   python3 "$ROOT/bump_assets.py" --check || bad=1
+  python3 "$ROOT/generate_markdown.py" --check --quiet || bad=1
   [ "$bad" = 0 ] || exit 1
   echo "build-ts: check passed"
   exit 0
@@ -132,5 +135,7 @@ if [ -n "$STATE" ]; then
 fi
 
 # Always: bump_assets.py changes nothing when every stamp is current, and repairs a stale one
-# even when the compiled output did not change.
+# even when the compiled output did not change. generate_markdown.py works the same way for
+# the Markdown copies of the pages: a run that changes nothing writes nothing.
 python3 "$ROOT/bump_assets.py"
+python3 "$ROOT/generate_markdown.py"

@@ -31,6 +31,22 @@ tools/build-ts.sh --force   # like the plain build, but overwrites a .js that ho
 ```
 The build refuses to overwrite a `.js` that was edited by hand: port the edit into `ts/` and build again. Run the check before every commit that touches `ts/`, a root `.js` or a page; `git config core.hooksPath tools/hooks` makes git run it for you in that clone. The compiler is the one exact version in `package-lock.json`; nothing from npm is ever published with the site. `lucide.min.js` is third-party and stays as it is.
 
+## Markdown copies of the pages
+Every indexable page has a Markdown copy beside it for AI assistants: `about.html` gives `about.md`, served at `https://stormberry.as/about.md`. `generate_markdown.py` writes them. It uses the Python standard library only.
+```bash
+python3 generate_markdown.py           # writes the copies, the head links and the llms.txt links
+python3 generate_markdown.py --check   # changes nothing; fails if anything is stale or a copy is not in git
+```
+- The HTML page is the source of truth. Never edit a `.md` copy by hand; change the page and run the script again.
+- A copy holds the page title, the page URL, the language and the text of `<main>`. It leaves out the navigation, the footer, scripts, forms, hidden elements and HTML comments.
+- Each page with a copy gets `<link rel="alternate" type="text/markdown" href="https://stormberry.as/<page>.md" />` in its head. The llms.txt link stays. A page that loses its copy also loses this link, and `--check` reports a link that is left over.
+- In `llms.txt` and `no-llms.txt` the script adds ` Markdown: <url>` to the end of each line that links a page with a copy. It never changes a description.
+- No copy for `404.html` and for pages marked noindex (`availability.html`, `qr.html`). GitHub Pages cannot send a noindex header for a `.md` file, so a copy of a noindex page could appear in search results. To give `qr.html` a copy, first remove its noindex.
+- The output is the same for the same HTML, so a run that changes nothing writes nothing.
+- `_config.yml` must keep `require_front_matter: true`. Without it, GitHub Pages renders `about.md` into a second `about.html`. The copies must never start with `---`.
+
+Release step: run `python3 generate_markdown.py` before each commit that changes a page, and commit the copies with the page. Run `python3 generate_markdown.py --check` before each push. `tools/build-ts.sh` runs the script, and `tools/build-ts.sh --check` (and so the optional pre-commit hook) runs the check.
+
 ## Contact-form Worker (TypeScript)
 `cloudflare-worker/` is the contact form's Cloudflare Worker. It is deployed by wrangler, never by GitHub Pages or the nsite (both leave the folder out). Edit `cloudflare-worker/index.ts`; wrangler compiles it when it deploys, but it only strips the types and never checks them, so check first:
 ```bash

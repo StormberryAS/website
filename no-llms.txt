@@ -6,22 +6,22 @@ Grunnlagt av Marcos Thomassen Povoa etter fjorten år med salg av komplekse indu
 
 ## Viktige lenker
 
-- [Hovedside](https://stormberry.as/no): Hva en operasjonell KI-partner er, kretsløpet i tre bevegelser, og hvem det er for.
-- [Slik jobber vi](https://stormberry.as/no-tjenester): De tre bevegelsene i kretsløpet, én for én, og hva en kunde faktisk får.
-- [Kretsløpet i sin helhet](https://stormberry.as/no-ki): Den mest utfyllende beskrivelsen av den operasjonelle KI-praksisen.
-- [KI i salgspipelinen](https://stormberry.as/no-salg): Hver avtale vurdert mot dine strategiske prioriteringer, slik at de rette mulighetene kommer fram.
-- [KI i strategien](https://stormberry.as/no-strategi): Faktiske pipeline- og driftsdata brukt til å oppdatere strategien, slik at den beskriver virkeligheten pluss et mål.
-- [Global leveranse](https://stormberry.as/no-kultur): Krysskulturell kommunikasjon innbakt i hver bevegelse, ikke solgt som en egen tjeneste.
-- [Om Stormberry AS](https://stormberry.as/no-om-oss): Selskapet, grunnleggeren og bakgrunnen fra industrielt og maritimt salg.
-- [Kontakt](https://stormberry.as/no-kontakt): E-post, telefon eller skjema sendt over kryptert forbindelse (HTTPS). Ingen informasjonskapsler og ingen analyseskript. Vi svarer innen to virkedager.
+- [Hovedside](https://stormberry.as/no): Hva en operasjonell KI-partner er, kretsløpet i tre bevegelser, og hvem det er for. Markdown: https://stormberry.as/no.md
+- [Slik jobber vi](https://stormberry.as/no-tjenester): De tre bevegelsene i kretsløpet, én for én, og hva en kunde faktisk får. Markdown: https://stormberry.as/no-tjenester.md
+- [Kretsløpet i sin helhet](https://stormberry.as/no-ki): Den mest utfyllende beskrivelsen av den operasjonelle KI-praksisen. Markdown: https://stormberry.as/no-ki.md
+- [KI i salgspipelinen](https://stormberry.as/no-salg): Hver avtale vurdert mot dine strategiske prioriteringer, slik at de rette mulighetene kommer fram. Markdown: https://stormberry.as/no-salg.md
+- [KI i strategien](https://stormberry.as/no-strategi): Faktiske pipeline- og driftsdata brukt til å oppdatere strategien, slik at den beskriver virkeligheten pluss et mål. Markdown: https://stormberry.as/no-strategi.md
+- [Global leveranse](https://stormberry.as/no-kultur): Krysskulturell kommunikasjon innbakt i hver bevegelse, ikke solgt som en egen tjeneste. Markdown: https://stormberry.as/no-kultur.md
+- [Om Stormberry AS](https://stormberry.as/no-om-oss): Selskapet, grunnleggeren og bakgrunnen fra industrielt og maritimt salg. Markdown: https://stormberry.as/no-om-oss.md
+- [Kontakt](https://stormberry.as/no-kontakt): E-post, telefon eller skjema sendt over kryptert forbindelse (HTTPS). Ingen informasjonskapsler og ingen analyseskript. Vi svarer innen to virkedager. Markdown: https://stormberry.as/no-kontakt.md
 
 ## Spesialiserte tilbud
 
-- [KI-forordningen artikkel 4, opplæring](https://stormberry.as/ai-act-artikkel-4-opplaering): Halvdags- og heldagskurs i KI-kompetanse for norske bedrifter, oppdatert etter regelendringen i juli 2026.
-- [OnSide AI-partnerskap](https://stormberry.as/no-partnerskap): Stormberry AS er offisiell distribusjonspartner for OnSide AI i Norge, med sanntids KI-videointelligens for norsk industri.
+- [KI-forordningen artikkel 4, opplæring](https://stormberry.as/ai-act-artikkel-4-opplaering): Halvdags- og heldagskurs i KI-kompetanse for norske bedrifter, oppdatert etter regelendringen i juli 2026. Markdown: https://stormberry.as/ai-act-artikkel-4-opplaering.md
+- [OnSide AI-partnerskap](https://stormberry.as/no-partnerskap): Stormberry AS er offisiell distribusjonspartner for OnSide AI i Norge, med sanntids KI-videointelligens for norsk industri. Markdown: https://stormberry.as/no-partnerskap.md
 
 ## Valgfritt
 
-- [Personvernerklæring](https://stormberry.as/no-personvern): Ingen informasjonskapsler, ingen analyseskript, og ingen data som selges, deles eller tjenes penger på.
-- [Stormberry Labs](https://stormberry.as/labs): En levende portefølje av fungerende KI-prototyper, hver bygget i én økt og publisert som et fungerende verktøy. På engelsk.
+- [Personvernerklæring](https://stormberry.as/no-personvern): Ingen informasjonskapsler, ingen analyseskript, og ingen data som selges, deles eller tjenes penger på. Markdown: https://stormberry.as/no-personvern.md
+- [Stormberry Labs](https://stormberry.as/labs): En levende portefølje av fungerende KI-prototyper, hver bygget i én økt og publisert som et fungerende verktøy. På engelsk. Markdown: https://stormberry.as/labs.md
 - [Engelsk llms.txt](https://stormberry.as/llms.txt): Denne filen på engelsk, med blogg og Labs.

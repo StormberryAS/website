@@ -21,7 +21,9 @@ english_only = [
     'blog202605',
     'blog202606',
     'blog202607',
-    'blog202608'
+    'blog202608',
+    'blog202609',
+    'blog202610'
 ]
 
 # English slug -> Norwegian slug. The Norwegian pages are flat files at the repo
